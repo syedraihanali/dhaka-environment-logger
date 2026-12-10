@@ -302,5 +302,21 @@
     "air_o3": 20.58,
     "air_aqi": 5,
     "uv_index": 0
+  },
+  {
+    "time_local": "2026-12-10 04:11:38 PM BDT",
+    "city": "Dhaka, BD",
+    "temp_c": 25.02,
+    "humidity": 36,
+    "pressure": 1012,
+    "weather": "haze",
+    "wind_speed": 2.57,
+    "air_pm2_5": 87.53,
+    "air_pm10": 103.54,
+    "air_co": 401.3,
+    "air_no2": 4.5,
+    "air_o3": 140.29,
+    "air_aqi": 5,
+    "uv_index": 0.3296
   }
 ]
