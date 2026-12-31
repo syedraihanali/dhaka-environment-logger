@@ -1,0 +1,18 @@
+[
+  {
+    "time_local": "2027-01-01 01:25:34 AM BDT",
+    "city": "Dhaka, BD",
+    "temp_c": 16.02,
+    "humidity": 82,
+    "pressure": 1015,
+    "weather": "haze",
+    "wind_speed": 2.57,
+    "air_pm2_5": 111.39,
+    "air_pm10": 123.69,
+    "air_co": 606.05,
+    "air_no2": 7.3,
+    "air_o3": 73.07,
+    "air_aqi": 5,
+    "uv_index": 0
+  }
+]
